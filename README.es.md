@@ -1,67 +1,58 @@
-# Trayectoria de aprendizaje con Security Blue Team
+# Security Blue Team · Formación y evidencias
 
 [English](README.md) · **Español**
 
-¡Bienvenido a mi trayectoria de aprendizaje con Security Blue Team! Este repositorio documenta mi progreso, mis logros y mis reflexiones a lo largo de los cursos e itinerarios formativos de [Security Blue Team](https://elearning.securityblue.team/).
+Registro estructurado de mi aprendizaje con [Security Blue Team](https://elearning.securityblue.team/), orientado a prepararme para un puesto de nivel inicial en Blue Team.
 
-## Progreso de los cursos
+![13 registros formativos, 12 certificados PDF enlazados y un registro sin PDF](media/overview.es.svg)
 
-A continuación se muestra un resumen de mi progreso en los cursos de formación:
+**13 registros · 12 PDF enlazados · 1 registro sin PDF.** Los archivos originales de los certificados se conservan intactos. Son evidencias de formación, no una afirmación de experiencia profesional ni de una certificación independiente obtenida.
 
-### Cursos de formación
+## Explorar por temática
 
-| Nombre del curso                      | Fecha de finalización (ISO) |
-|---------------------------------------|----------------|
-| [Introduction to Network Analysis](./certs/Introduction%20to%20Network%20Analysis-course.pdf)      | 2024-05-29    |
-| [Introduction to OSINT](./certs/Introduction%20to%20OSINT-course.pdf)                 | 2024-07-30     |
-| [Introduction to Digital Forensics](./certs/Introduction%20to%20Digital%20Forensics-course.pdf)     | 2024-07-24     |
-| [Introduction to Dark Web Operations](./certs/Introduction%20to%20Dark%20Web%20Operations-course.pdf)   | 2024-05-28     |
-| [Introduction to Threat Hunting](./certs/Introduction%20to%20Threat%20Hunting-course.pdf)       | 2024-07-31     |
-| [Introduction to Vulnerability Management](./certs/Introduction%20to%20Vulnerability%20Management-course.pdf) | 2024-07-31  |
-| [Mental Health in Cybersecurity](./certs/Mental%20Health%20in%20Cybersecurity-course.pdf)        | 2024-08-02     |
-| [Blue Team Junior Analyst Pathway Bundle](./certs/Blue%20Team%20Junior%20Analyst%20Pathway%20Bundle-btja.pdf) | 2024-07-31   |
-| [Introduction to Virtual Machines](./certs/Introduction%20to%20Virtual%20Machines-course.pdf)      | 2024-05-28    |
-| [Introduction to PowerShell](./certs/Introduction%20to%20PowerShell-course.pdf)            | 2024-10-23    |
-| Cybersecurity Interview Preparation   | 2024-05-28    |
-| [Introduction to Python](./certs/Introduction%20to%20Python-course.pdf)                | 2025-01-28      |
-| [Introduction to Bash](./certs/Introduction%20to%20Bash-course.pdf)                  | 2025-02-08      |
+| Qué quieres revisar | Dónde ir |
+| --- | --- |
+| Inteligencia de amenazas, redes y análisis forense | [Análisis defensivo](#análisis-defensivo) |
+| Fundamentos de sistemas y automatización | [Sistemas y automatización](#sistemas-y-automatización) |
+| Itinerario Blue Team y preparación profesional | [Itinerario y desarrollo profesional](#itinerario-y-desarrollo-profesional) |
 
----
+## Análisis defensivo
 
-## Aspectos destacados de mi aprendizaje
+| Curso o itinerario registrado | Finalización (ISO) |
+| --- | --- |
+| [Introduction to Network Analysis](./certs/Introduction%20to%20Network%20Analysis-course.pdf) | 2024-05-29 |
+| [Introduction to OSINT](./certs/Introduction%20to%20OSINT-course.pdf) | 2024-07-30 |
+| [Introduction to Digital Forensics](./certs/Introduction%20to%20Digital%20Forensics-course.pdf) | 2024-07-24 |
+| [Introduction to Dark Web Operations](./certs/Introduction%20to%20Dark%20Web%20Operations-course.pdf) | 2024-05-28 |
+| [Introduction to Threat Hunting](./certs/Introduction%20to%20Threat%20Hunting-course.pdf) | 2024-07-31 |
+| [Introduction to Vulnerability Management](./certs/Introduction%20to%20Vulnerability%20Management-course.pdf) | 2024-07-31 |
 
-### Aprender, practicar y demostrar
+## Sistemas y automatización
 
-He desarrollado y perfeccionado activamente mis habilidades de Blue Team mediante cursos centrados en el análisis de redes, OSINT, informática forense digital y otras áreas. Cada paso fortalece mis conocimientos fundamentales y me prepara para seguir practicando la defensa de forma aplicada.
+| Curso o itinerario registrado | Finalización (ISO) |
+| --- | --- |
+| [Introduction to Virtual Machines](./certs/Introduction%20to%20Virtual%20Machines-course.pdf) | 2024-05-28 |
+| [Introduction to PowerShell](./certs/Introduction%20to%20PowerShell-course.pdf) | 2024-10-23 |
+| [Introduction to Python](./certs/Introduction%20to%20Python-course.pdf) | 2025-01-28 |
+| [Introduction to Bash](./certs/Introduction%20to%20Bash-course.pdf) | 2025-02-08 |
 
-### Práctica guiada
+## Itinerario y desarrollo profesional
 
-Los laboratorios y ejercicios prácticos de estos cursos me han brindado experiencia formativa. Al trabajar con herramientas y técnicas guiadas, he adquirido una comprensión más sólida de los fundamentos de Blue Team.
+| Curso o itinerario registrado | Finalización (ISO) |
+| --- | --- |
+| [Blue Team Junior Analyst Pathway Bundle](./certs/Blue%20Team%20Junior%20Analyst%20Pathway%20Bundle-btja.pdf) | 2024-07-31 |
+| [Mental Health in Cybersecurity](./certs/Mental%20Health%20in%20Cybersecurity-course.pdf) | 2024-08-02 |
+| Cybersecurity Interview Preparation | 2024-05-28 |
 
-### Registrar y medir el progreso
+**Nota sobre la evidencia:** Cybersecurity Interview Preparation figura como completado, pero no se incluye aquí su PDF. El paquete del itinerario cuenta como un registro en el total anterior, no como un conjunto adicional de certificados únicos.
 
-La plataforma Security Blue Team facilita el seguimiento de mi progreso formativo. Ver mis logros me motiva a seguir aprendiendo y mejorando mis habilidades.
+## Cómo enfoco el aprendizaje
 
-### Preparación para el sector
+- **Aprender:** desarrollar fundamentos de análisis de redes, OSINT e informática forense digital.
+- **Practicar:** realizar ejercicios guiados en entornos defensivos.
+- **Demostrar:** conservar evidencias de finalización, registrar el progreso y explicitar qué queda sin verificar.
+- **Prepararse:** incluir preparación para entrevistas y salud mental junto al estudio técnico.
 
-Cursos como «Cybersecurity Interview Preparation» y «Mental Health in Cybersecurity» me han ayudado a prepararme para el ámbito de la ciberseguridad. Estos cursos aportan conocimientos que van más allá de los aspectos técnicos.
-
----
-
-## ¿Por qué Security Blue Team?
-
-Los cursos interactivos e integrales de Security Blue Team han sido muy útiles para mi aprendizaje. Su enfoque práctico complementa la teoría con ejercicios defensivos guiados.
-
-Desde los conocimientos fundamentales hasta técnicas más avanzadas, la plataforma me ha ayudado a prepararme para un puesto de nivel inicial en Blue Team.
-
----
-
-## Evidencias de los certificados
-
-Los nombres enlazados en la tabla de progreso abren los PDF de los certificados correspondientes, almacenados en este repositorio. **Cybersecurity Interview Preparation** figura como completado, pero actualmente no se incluye aquí un archivo de certificado para ese curso.
-
----
-
-## Portfolio relacionado
+La formación guiada de Security Blue Team me ayuda a prepararme para un puesto inicial en Blue Team. Estos registros se distinguen de las evidencias operativas de mis proyectos.
 
 [Consulta mi trayectoria formativa y los certificados](https://jimblogic.github.io/#certifications).
