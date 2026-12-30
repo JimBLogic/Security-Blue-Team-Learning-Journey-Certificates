@@ -55,4 +55,4 @@ A structured record of my learning through [Security Blue Team](https://elearnin
 
 Security Blue Team's guided training helps me develop toward an entry-level Blue Team role. These records are separate from operational project evidence.
 
-[View the full certifications and learning journey](https://jimblogic.github.io/#certifications).
+[View the full certifications and learning journey](https://jimblogic.github.io/certifications/).
