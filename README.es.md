@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-Registro estructurado de mi aprendizaje con [Security Blue Team](https://elearning.securityblue.team/), orientado a prepararme para un puesto de nivel inicial en Blue Team.
+Registro estructurado de mi aprendizaje con Security Blue Team, orientado a prepararme para un puesto de nivel inicial en Blue Team. El proveedor pasó a llamarse Centri el 1 de junio de 2026; su [comunicado oficial del cambio de marca](https://support.centri.org/hc/en-gb/articles/27011790069276-Security-Blue-Team-is-now-Centri) explica que los registros con el nombre anterior siguen siendo válidos. [Portal de formación actual](https://elearning.centri.org/) (requiere iniciar sesión); la [dirección anterior](https://elearning.securityblue.team/) redirige al nuevo portal.
 
 ![13 registros formativos, 12 certificados PDF enlazados y un registro sin PDF](media/overview.es.svg)
 
@@ -45,6 +45,10 @@ Registro estructurado de mi aprendizaje con [Security Blue Team](https://elearni
 | Cybersecurity Interview Preparation | 2024-05-28 |
 
 **Nota sobre la evidencia:** Cybersecurity Interview Preparation figura como completado, pero no se incluye aquí su PDF. El paquete del itinerario cuenta como un registro en el total anterior, no como un conjunto adicional de certificados únicos.
+
+## Atribución del emisor y límites de verificación
+
+Los registros documentan mi propia formación. Los diseños de los certificados, nombres y marcas son materiales del emisor; esta colección no reivindica su autoría ni concede derechos de reutilización. Los PDF enlazados son evidencias históricas, no verificadas individualmente por el emisor en este repositorio. No se añaden identificadores personales de verificación del emisor.
 
 ## Cómo enfoco el aprendizaje
 
