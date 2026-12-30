@@ -1,5 +1,7 @@
 # Security Blue Team Learning Journey
 
+**English** · [Español](README.es.md)
+
 Welcome to my Security Blue Team learning journey! This repository documents my progress, achievements, and reflections as I navigate the courses and pathways provided by [Security Blue Team](https://elearning.securityblue.team/).
 
 ## Courses Progress
