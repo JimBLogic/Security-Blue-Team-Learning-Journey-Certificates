@@ -55,4 +55,4 @@ Registro estructurado de mi aprendizaje con [Security Blue Team](https://elearni
 
 La formación guiada de Security Blue Team me ayuda a prepararme para un puesto inicial en Blue Team. Estos registros se distinguen de las evidencias operativas de mis proyectos.
 
-[Consulta mi trayectoria formativa y los certificados](https://jimblogic.github.io/#certifications).
+[Consulta mi trayectoria formativa y los certificados](https://jimblogic.github.io/certifications/).
