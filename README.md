@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-A structured record of my learning through [Security Blue Team](https://elearning.securityblue.team/), supporting preparation for an entry-level Blue Team role.
+A structured record of my learning through Security Blue Team, supporting preparation for an entry-level Blue Team role. The provider renamed itself Centri on 1 June 2026; its [official rebrand notice](https://support.centri.org/hc/en-gb/articles/27011790069276-Security-Blue-Team-is-now-Centri) explains that records under the former name remain valid. [Current learning portal](https://elearning.centri.org/) (sign-in required); [former portal address](https://elearning.securityblue.team/) redirects there.
 
 ![13 recorded training entries, 12 linked PDF certificates, one entry without a PDF](media/overview.en.svg)
 
@@ -45,6 +45,10 @@ A structured record of my learning through [Security Blue Team](https://elearnin
 | Cybersecurity Interview Preparation | 2024-05-28 |
 
 **Evidence note:** Cybersecurity Interview Preparation is recorded as completed; no PDF for it is included. The pathway bundle is one recorded entry in the count above, not an additional set of unique certificates.
+
+## Issuer attribution and verification limits
+
+The learning records document my own training. The certificate designs, names and branding are the issuer’s materials; this collection does not claim ownership of them or grant reuse rights. The linked PDFs are historical evidence, not individually verified by the issuer in this repository. No personal issuer-side verification identifiers are added here.
 
 ## How I approach learning
 
